@@ -11,11 +11,11 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.1",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "@sitecraft/schema": "workspace:*",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "tsx": "^4.19.2"
+    "tsx": "^4.23.16"
   }
 }
